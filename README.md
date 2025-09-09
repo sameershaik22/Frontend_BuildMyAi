@@ -1,1 +1,1 @@
-# ai_frontend
+# ai-frontend
