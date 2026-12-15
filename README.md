@@ -1,5 +1,7 @@
 # BuildMyAI — Frontend
 
+[![Frontend CI](https://github.com/sameershaik22/Frontend_BuildMyAi/actions/workflows/ci.yml/badge.svg)](https://github.com/sameershaik22/Frontend_BuildMyAi/actions/workflows/ci.yml)
+
 Frontend application workspace for the BuildMyAI project, built with Next.js, React, and TypeScript.
 
 ## Technology
